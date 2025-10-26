@@ -1,0 +1,11 @@
+{
+  "neglect_ranges": {
+    "green": [0, 3],
+    "amber": [4, 14],
+    "red": [15, 9999]
+  },
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 587,
+  "sender_email": "parnikareddy.ippagunta@gmail.com",
+  "sender_password": "uelv pexi itix bikc"
+}

@@ -1,0 +1,43 @@
+QWidget { 
+  background: #F7F8FA;
+  font-family: "Segoe UI";
+  color: #111827;
+  font-size: 14px;
+}
+
+/* buttons */
+QPushButton {
+  background: #3B82F6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+}
+QPushButton:hover { background: #1D4ED8; }
+QPushButton:pressed { background: #1E40AF; }
+
+/* table */
+QTableView, QTableWidget {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  gridline-color: #E5E7EB;
+  selection-background-color: #DBEAFE;
+}
+QHeaderView::section {
+  background: #F9FAFB;
+  font-weight: bold;
+  padding: 6px;
+}
+QTableView::item:!selected:alternate {
+  background: #FAFAFB;
+}
+
+/* status bar */
+QStatusBar {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+  padding: 4px;
+}
