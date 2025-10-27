@@ -6,6 +6,7 @@
   },
   "smtp_server": "smtp.gmail.com",
   "smtp_port": 587,
-  "sender_email": "parnikareddy.ippagunta@gmail.com",
-  "sender_password": "uelv pexi itix bikc"
+  "sender_email": "xyz@gmail.com",
+  "sender_password": "abcd efgh ijkl mnop"
+
 }
